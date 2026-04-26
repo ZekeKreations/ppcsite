@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+sellyourhouseusa.co	TRUE	/	FALSE	1999999999	_lscache_vary	9e15a0cff0a4f7b7da7656f844f3128b
+
